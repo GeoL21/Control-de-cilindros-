@@ -7,6 +7,7 @@
 <link rel="icon" href="icon-192.png?v=20261117">
 <link rel="apple-touch-icon" href="icon-192.png?v=20261117">
 <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400..900&display=swap" rel="stylesheet">
+<script>/* Orientación de pantalla compartida por las apps del portal (apps:orient = auto | v | h) */(function(){var d=document.documentElement;function f(){var m='auto';try{m=localStorage.getItem('apps:orient')||'auto'}catch(e){}var v=m==='v'||(m==='auto'&&innerHeight>innerWidth&&innerWidth>=700);if(d.classList.contains('vert')!==v){d.classList.toggle('vert',v);try{dispatchEvent(new Event('orientcambio'))}catch(e){}}}f();addEventListener('resize',f);addEventListener('storage',function(e){if(e.key==='apps:orient')f()});window.aplicarOrientApps=f;})();</script>
 <style>
 :root{--ease-out:cubic-bezier(0.23,1,0.32,1);--vino:#6A1B3A;--vino2:#4E1229;--rosa:#F7F1F3;--borde:#DCC8D0;--txt:#26181D;--ok:#2E7D5B;--aviso:#C77700;--mal:#B3261E}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -209,29 +210,29 @@ button:active:not(:disabled),.modal a:active,.hit a:active{transform:scale(.98)}
 
 /* ---------- PC: pantalla completa (desde 1024 px) ---------- */
 @media (min-width:1024px){
-body{padding-bottom:0;padding-left:220px}
-header{display:none}
-.topbar{max-width:none;flex-direction:row;align-items:center;gap:16px;padding:20px 28px 0}
-.topbar .tt{display:block;flex:none}.topbar h2{margin:0;font-size:24px;font-weight:860}.topbar .tt small{display:block;color:#6d5a64;font-size:13px;font-weight:660}
-.topbar .progreso{flex:1;max-width:620px}
-.estado{margin-left:auto;order:0!important}
-nav .marca{display:flex;gap:10px;align-items:center;padding:2px 6px 16px}
-.marca img{width:42px;height:42px;border-radius:50%;border:2px solid var(--vino);padding:1px;background:#fff}
-.marca b{color:var(--vino);font-weight:860;font-size:14.5px;line-height:1.2}
-nav .pie{display:block;margin-top:auto;font-size:11.5px;color:#9a8790;padding:0 8px;font-weight:560;line-height:1.4}
-nav{top:0;bottom:0;right:auto;width:220px;display:flex;flex-direction:column;gap:4px;border-top:0;border-right:1px solid var(--borde);padding:18px 12px;background:#fff}
-nav button{flex-direction:row;justify-content:flex-start;gap:12px;font-size:15px;padding:13px 14px;border-radius:12px;color:#5b4650}
-nav button:hover{background:var(--rosa)}
-nav button.on{background:var(--rosa);color:var(--vino);box-shadow:none}
-.wrap,.wrap.ancho{max-width:none;padding:22px 28px}
+:where(html:not(.vert)) body{padding-bottom:0;padding-left:220px}
+:where(html:not(.vert)) header{display:none}
+:where(html:not(.vert)) .topbar{max-width:none;flex-direction:row;align-items:center;gap:16px;padding:20px 28px 0}
+:where(html:not(.vert)) .topbar .tt{display:block;flex:none}:where(html:not(.vert)) .topbar h2{margin:0;font-size:24px;font-weight:860}:where(html:not(.vert)) .topbar .tt small{display:block;color:#6d5a64;font-size:13px;font-weight:660}
+:where(html:not(.vert)) .topbar .progreso{flex:1;max-width:620px}
+:where(html:not(.vert)) .estado{margin-left:auto;order:0!important}
+:where(html:not(.vert)) nav .marca{display:flex;gap:10px;align-items:center;padding:2px 6px 16px}
+:where(html:not(.vert)) .marca img{width:42px;height:42px;border-radius:50%;border:2px solid var(--vino);padding:1px;background:#fff}
+:where(html:not(.vert)) .marca b{color:var(--vino);font-weight:860;font-size:14.5px;line-height:1.2}
+:where(html:not(.vert)) nav .pie{display:block;margin-top:auto;font-size:11.5px;color:#9a8790;padding:0 8px;font-weight:560;line-height:1.4}
+:where(html:not(.vert)) nav{top:0;bottom:0;right:auto;width:220px;display:flex;flex-direction:column;gap:4px;border-top:0;border-right:1px solid var(--borde);padding:18px 12px;background:#fff}
+:where(html:not(.vert)) nav button{flex-direction:row;justify-content:flex-start;gap:12px;font-size:15px;padding:13px 14px;border-radius:12px;color:#5b4650}
+:where(html:not(.vert)) nav button:hover{background:var(--rosa)}
+:where(html:not(.vert)) nav button.on{background:var(--rosa);color:var(--vino);box-shadow:none}
+:where(html:not(.vert)) .wrap,:where(html:not(.vert)) .wrap.ancho{max-width:none;padding:22px 28px}
 /* (acomodo de PC de la ronda: ver "Reorganización como el bosquejo") */
-.hgrid{gap:18px}
-.hcol{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;align-content:start;padding:12px}
-.hcol h3,.hcol .vacio{grid-column:1/-1;margin:0}
-.hit{margin:0}
-.toast{bottom:28px;left:calc(50% + 110px)}
-button:not(:disabled),a{cursor:pointer}
-.chip:hover,.seg button:hover{border-color:var(--vino)}
+:where(html:not(.vert)) .hgrid{gap:18px}
+:where(html:not(.vert)) .hcol{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;align-content:start;padding:12px}
+:where(html:not(.vert)) .hcol h3,:where(html:not(.vert)) .hcol .vacio{grid-column:1/-1;margin:0}
+:where(html:not(.vert)) .hit{margin:0}
+:where(html:not(.vert)) .toast{bottom:28px;left:calc(50% + 110px)}
+:where(html:not(.vert)) button:not(:disabled),:where(html:not(.vert)) a{cursor:pointer}
+:where(html:not(.vert)) .chip:hover,:where(html:not(.vert)) .seg button:hover{border-color:var(--vino)}
 }
 
 /* ---------- Estándar visual (Material 3, estilo Mornye) – 16 nov 2026 ----------
@@ -292,6 +293,7 @@ canvas.firma{border:1.5px dashed #B9A0A4;border-radius:16px}
 .fbtn.sec{border-width:1px}
 /* Encabezado del celular igual al bosquejo aprobado: volver a la izquierda, logo a la derecha, título grande */
 @media (max-width:1023px){header{display:block;padding:calc(20px + env(safe-area-inset-top)) 16px 8px}}
+@media (min-width:1024px){:where(html.vert) header{display:block;padding:calc(20px + env(safe-area-inset-top)) 16px 8px}}
 header .hrow{display:flex;align-items:center;justify-content:space-between}
 header .volver{width:48px;height:48px;border-radius:24px;background:var(--tarjeta2);color:var(--txt);display:flex;align-items:center;justify-content:center;transition:transform 150ms var(--ease-out)}
 header .volver:active{transform:scale(.94)}
@@ -312,16 +314,16 @@ nav button.on .i{background:var(--rosa);color:var(--cont)}
 @media (prefers-reduced-motion:reduce){.wrap>.card,.wrap>.add,.progreso,.hcol{animation:none}}
 /* PC: menú lateral con pastillas */
 @media (min-width:1024px){
- nav{background:var(--tarjeta);border-right:0;padding:20px 12px}
- nav button{font-size:15px;font-weight:560;padding:14px 18px;border-radius:28px;color:var(--sec2);gap:14px}
- nav button .i{padding:0;background:none!important;width:22px;height:22px}
- nav button:hover{background:var(--tarjeta2)}
- nav button.on{background:var(--rosa);color:var(--cont);font-weight:760}
- .marca img{border:0;padding:0;background:none;width:48px;height:48px}
- .marca b{color:var(--txt);font-weight:760}
- .topbar h2{font-weight:760;letter-spacing:-.3px;font-size:28px}
- .chip:hover,.seg button:hover{border-color:var(--vino)}
- .seg button:not(.on):hover{background:var(--tarjeta2)}
+ :where(html:not(.vert)) nav{background:var(--tarjeta);border-right:0;padding:20px 12px}
+ :where(html:not(.vert)) nav button{font-size:15px;font-weight:560;padding:14px 18px;border-radius:28px;color:var(--sec2);gap:14px}
+ :where(html:not(.vert)) nav button .i{padding:0;background:none!important;width:22px;height:22px}
+ :where(html:not(.vert)) nav button:hover{background:var(--tarjeta2)}
+ :where(html:not(.vert)) nav button.on{background:var(--rosa);color:var(--cont);font-weight:760}
+ :where(html:not(.vert)) .marca img{border:0;padding:0;background:none;width:48px;height:48px}
+ :where(html:not(.vert)) .marca b{color:var(--txt);font-weight:760}
+ :where(html:not(.vert)) .topbar h2{font-weight:760;letter-spacing:-.3px;font-size:28px}
+ :where(html:not(.vert)) .chip:hover,:where(html:not(.vert)) .seg button:hover{border-color:var(--vino)}
+ :where(html:not(.vert)) .seg button:not(.on):hover{background:var(--tarjeta2)}
 }
 
 /* ---------- Reorganización como el bosquejo aprobado (16 nov 2026) ---------- */
@@ -393,14 +395,14 @@ nav button.on .i{background:var(--rosa);color:var(--cont)}
 .fbtn{display:flex;gap:8px}
 /* PC: dos columnas (datos a la izquierda, cilindros a la derecha) */
 @media (min-width:1024px){
- #vNueva:not([style*="none"]){display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"sede cil" "ronda cil" "rec cil" "acc acc" "desc desc";column-gap:32px;align-items:start;max-width:1200px}
- #vNueva section{margin-bottom:24px}
- .sec-sede{grid-area:sede}.sec-ronda{grid-area:ronda}.sec-cil{grid-area:cil}.sec-rec{grid-area:rec}
- #vNueva>.acc{grid-area:acc;position:static;justify-self:end;width:min(420px,100%);padding:0}
- #vNueva>.acc .reg{box-shadow:none}
- #vNueva>.desc{grid-area:desc;justify-self:end;width:min(420px,100%)}
- .snack{bottom:28px;left:calc(220px + 28px);right:28px}
- .mas summary:hover{background:var(--tarjeta2)}
+ :where(html:not(.vert)) #vNueva:not([style*="none"]){display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"sede cil" "ronda cil" "rec cil" "acc acc" "desc desc";column-gap:32px;align-items:start;max-width:1200px}
+ :where(html:not(.vert)) #vNueva section{margin-bottom:24px}
+ :where(html:not(.vert)) .sec-sede{grid-area:sede}:where(html:not(.vert)) .sec-ronda{grid-area:ronda}:where(html:not(.vert)) .sec-cil{grid-area:cil}:where(html:not(.vert)) .sec-rec{grid-area:rec}
+ :where(html:not(.vert)) #vNueva>.acc{grid-area:acc;position:static;justify-self:end;width:min(420px,100%);padding:0}
+ :where(html:not(.vert)) #vNueva>.acc .reg{box-shadow:none}
+ :where(html:not(.vert)) #vNueva>.desc{grid-area:desc;justify-self:end;width:min(420px,100%)}
+ :where(html:not(.vert)) .snack{bottom:28px;left:calc(220px + 28px);right:28px}
+ :where(html:not(.vert)) .mas summary:hover{background:var(--tarjeta2)}
 }
 
 /* Ronda bloqueada hasta iniciar con huella */
@@ -454,10 +456,10 @@ nav button{font-weight:860}
 .fir .av{font-weight:860}
 .fbtn{font-weight:860}
 .ferr{font-weight:760}
-@media (min-width:1024px){.topbar h2{font-weight:860}
-.topbar .tt small{font-weight:760}
-.marca b{font-weight:860}
-nav .pie{font-weight:660}
+@media (min-width:1024px){:where(html:not(.vert)) .topbar h2{font-weight:860}
+:where(html:not(.vert)) .topbar .tt small{font-weight:760}
+:where(html:not(.vert)) .marca b{font-weight:860}
+:where(html:not(.vert)) nav .pie{font-weight:660}
 }header h1{font-weight:860}
 .card h2{font-weight:760}
 label,.lab{font-weight:660}
@@ -470,10 +472,10 @@ label,.lab{font-weight:660}
 header h1{font-weight:860}
 nav button{font-weight:660}
 nav button.on{font-weight:860}
-@media (min-width:1024px){nav button{font-weight:660}
-nav button.on{font-weight:860}
-.marca b{font-weight:860}
-.topbar h2{font-weight:860}
+@media (min-width:1024px){:where(html:not(.vert)) nav button{font-weight:660}
+:where(html:not(.vert)) nav button.on{font-weight:860}
+:where(html:not(.vert)) .marca b{font-weight:860}
+:where(html:not(.vert)) .topbar h2{font-weight:860}
 }.titsec{font-weight:760}
 .card h2{font-weight:660}
 .estado .hora{font-weight:760}
@@ -494,10 +496,10 @@ nav button.on{font-weight:860}
 /* ---------- Botón redondo de volver al portal también en el PC (17 nov 2026) ---------- */
 .volver-pc{display:none}
 @media (min-width:1024px){
-  .volver-pc{display:flex;width:48px;height:48px;border-radius:24px;background:var(--tarjeta2);color:var(--txt);align-items:center;justify-content:center;margin:0 0 14px;text-decoration:none;transition:transform 150ms cubic-bezier(.23,1,.32,1)}
-  .volver-pc svg{width:24px;height:24px}
-  .volver-pc:hover{background:#FFCCD4}
-  .volver-pc:active{transform:scale(.94)}
+  :where(html:not(.vert)) .volver-pc{display:flex;width:48px;height:48px;border-radius:24px;background:var(--tarjeta2);color:var(--txt);align-items:center;justify-content:center;margin:0 0 14px;text-decoration:none;transition:transform 150ms cubic-bezier(.23,1,.32,1)}
+  :where(html:not(.vert)) .volver-pc svg{width:24px;height:24px}
+  :where(html:not(.vert)) .volver-pc:hover{background:#FFCCD4}
+  :where(html:not(.vert)) .volver-pc:active{transform:scale(.94)}
 }
 /* ---------- Ajuste 18 nov 2026 (revisión Pixel) ---------- */
 /* Íconos Material Symbols: la pestaña activa lleva el ícono relleno */
@@ -507,7 +509,7 @@ nav button .i.f{display:none}nav button.on .i.f{display:block}nav button.on .i.o
 @keyframes aparece{from{opacity:0;transform:scale(.4)}}
 /* Al tocar: 0,97 */
 button:active:not(:disabled),.modal a:active,.hit a:active,header .volver:active{transform:scale(.97)}
-@media (min-width:1024px){.volver-pc:active{transform:scale(.97)}}
+@media (min-width:1024px){:where(html:not(.vert)) .volver-pc:active{transform:scale(.97)}}
 /* Registrar siempre en vino, aunque falte algo (al tocarlo dice qué falta) */
 .reg.pend{background:var(--vino)}
 /* Colores que quedaban del vino anterior */
@@ -533,9 +535,9 @@ header p,.hit small,.nota,.ini-nota,.opc small,.fir small,#confirmar dt{color:va
 /* Aviso de versión nueva */
 .snack.nuevaver{bottom:calc(100px + env(safe-area-inset-bottom))}
 .snack.nuevaver b{justify-content:flex-start}
-@media (min-width:1024px){.snack.nuevaver{bottom:28px}}
+@media (min-width:1024px){:where(html:not(.vert)) .snack.nuevaver{bottom:28px}}
 /* Título de la pantalla en el PC: 34 px */
-@media (min-width:1024px){.topbar h2{font-size:34px;line-height:42px;font-weight:860}}
+@media (min-width:1024px){:where(html:not(.vert)) .topbar h2{font-size:34px;line-height:42px;font-weight:860}}
 header h1{font-weight:860}
 @media (prefers-reduced-motion:reduce){.resalta{animation:none;box-shadow:0 0 0 3px var(--mal)}.hit.mal{animation:none}.dibuja,.item.cerrado .rn .i{animation:none}
  button:active:not(:disabled),.modal a:active,.hit a:active,header .volver:active{transform:none}}
@@ -552,7 +554,7 @@ header .portal .i{width:24px;height:24px}
 header .portal:active{transform:scale(.97);background:var(--tarjeta2)}
 header h1{margin:40px 8px 6px}
 .volver-pc{background:none!important;width:48px;height:48px}
-@media (min-width:1024px){.volver-pc{position:absolute;top:26px;right:24px;margin:0}.estado{margin-right:56px}.volver-pc:hover{background:var(--tarjeta2)!important}}
+@media (min-width:1024px){:where(html:not(.vert)) .volver-pc{position:absolute;top:26px;right:24px;margin:0}:where(html:not(.vert)) .estado{margin-right:56px}:where(html:not(.vert)) .volver-pc:hover{background:var(--tarjeta2)!important}}
 /* Títulos de sección negros y más grandes, como Mornye */
 .titsec{font-size:20px;line-height:28px;color:var(--txt);margin:0 6px 12px}
 #vNueva section{margin-bottom:26px}
@@ -581,7 +583,7 @@ header h1{margin:40px 8px 6px}
 #cRealiza.compacta .linea .lt small{color:#6B2A35}
 /* Barra inferior y menú lateral neutros, pastilla en el contenedor suave */
 nav{background:var(--barra)}
-@media (min-width:1024px){nav{background:var(--barra)}nav button:hover{background:var(--tarjeta2)}}
+@media (min-width:1024px){:where(html:not(.vert)) nav{background:var(--barra)}:where(html:not(.vert)) nav button:hover{background:var(--tarjeta2)}}
 /* Historial y firmantes con las mismas superficies */
 .hcol h3{background:var(--rosa);color:var(--cont)}
 .hit{background:var(--tarjeta);box-shadow:none}
@@ -592,8 +594,8 @@ nav{background:var(--barra)}
 
 /* ---------- Pantalla completa en PC (23 nov 2026): contenido a todo el ancho. El celular no cambia. ---------- */
 @media (min-width:1024px){
-  .wrap,.wrap.ancho{max-width:none;margin:0;padding-left:28px;padding-right:28px}
-  #vNueva:not([style*="none"]){max-width:none;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);column-gap:28px}
+  :where(html:not(.vert)) .wrap,:where(html:not(.vert)) .wrap.ancho{max-width:none;margin:0;padding-left:28px;padding-right:28px}
+  :where(html:not(.vert)) #vNueva:not([style*="none"]){max-width:none;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);column-gap:28px}
 }
 </style></head><body>
 <header><div class="hrow"><img src="logo-crc.png" alt="Clínica Reina Catalina"><a class="portal" href="https://geol21.github.io/" aria-label="Abrir el portal de apps"><svg class="i" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true"><path d="M240-160q-33 0-56.5-23.5T160-240q0-33 23.5-56.5T240-320q33 0 56.5 23.5T320-240q0 33-23.5 56.5T240-160Zm240 0q-33 0-56.5-23.5T400-240q0-33 23.5-56.5T480-320q33 0 56.5 23.5T560-240q0 33-23.5 56.5T480-160Zm240 0q-33 0-56.5-23.5T640-240q0-33 23.5-56.5T720-320q33 0 56.5 23.5T800-240q0 33-23.5 56.5T720-160ZM240-400q-33 0-56.5-23.5T160-480q0-33 23.5-56.5T240-560q33 0 56.5 23.5T320-480q0 33-23.5 56.5T240-400Zm240 0q-33 0-56.5-23.5T400-480q0-33 23.5-56.5T480-560q33 0 56.5 23.5T560-480q0 33-23.5 56.5T480-400Zm240 0q-33 0-56.5-23.5T640-480q0-33 23.5-56.5T720-560q33 0 56.5 23.5T800-480q0 33-23.5 56.5T720-400ZM240-640q-33 0-56.5-23.5T160-720q0-33 23.5-56.5T240-800q33 0 56.5 23.5T320-720q0 33-23.5 56.5T240-640Zm240 0q-33 0-56.5-23.5T400-720q0-33 23.5-56.5T480-800q33 0 56.5 23.5T560-720q0 33-23.5 56.5T480-640Zm240 0q-33 0-56.5-23.5T640-720q0-33 23.5-56.5T720-800q33 0 56.5 23.5T800-720q0 33-23.5 56.5T720-640Z"/></svg></a></div><h1 id="hTit">Ronda de cilindros</h1><p id="hSub">Clínica Reina Catalina</p></header>

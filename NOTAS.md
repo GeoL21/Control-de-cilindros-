@@ -80,3 +80,6 @@ Sedes: Barranquilla y Baranoa.
 - Aviso "Hay una versión nueva de la app · Actualizar"; el service worker instala con `cache: 'reload'`.
 - `firmar.html` con el estándar Pixel.
 - El título de sección se llama `.titsec` (antes `.sec`, que chocaba con los botones secundarios).
+
+## Paleta Marfil y letras +20 (19 dic 2026, pedido por Jorge)
+Menos rosado, tirando a blanco: fondo `#FCFAF9`, tarjetas/filas `#F6F2F1`, `#EEE8E7`, barra `#F5F1F0`, resaltado de lo activo `#F1E1E3` (antes `#FFCCD4`), texto sobre él `#4A1F28`, líneas `#D4C9CA`. El vino `#84303F` y los colores de alerta no cambian. Todos los grosores de letra subieron 20 (580/680/780/880). Los íconos de las apps siguen con su círculo rosa (son imágenes).
